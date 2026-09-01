@@ -1,0 +1,13 @@
+ENTROPY
+This is considered as one of the most misinterpreted concepts in physics.
+we know, in a machine all type of input stream changes into byte stream (0,1) Whatever we write and save in a computer, it is stored in the form of bits. 
+we write many words in a file irrespective of the word limit. 
+a single letter has its own ascii value. and those ascii values have their own bits
+1 --> 0001 just a single letter stores many bits.
+so the question here is => what's the actual limit of the bits that can be stored in a computer?
+for that, we must understand the art of encoding
+
+A teacher asked his 3 scholar students:
+lets consider a 4-wheeled motor powered robot sent to mars. its actuators can perform only four operations which means its wheels can move only in 4 directions - up, right, left and down
+now the 4 operations should have their own bits. Condition: they should assing bits in a very efficient manner.
+
